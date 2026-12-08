@@ -42,3 +42,7 @@ Machine-readable form: [ai_disclosure.json](ai_disclosure.json), conforming to P
 - The names and terms listed above
 
 Nothing in this file changes the terms in NOTICE.md or LICENSE.md.
+
+## 2026-12-07: License
+
+The license references in this repository were edited with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed them. LICENSE.md is the unmodified CC BY 4.0 legal code.

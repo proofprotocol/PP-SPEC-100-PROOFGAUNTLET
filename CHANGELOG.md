@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-07
+- Licensed under CC BY 4.0. LICENSE.md is the standard Creative Commons legal code, unmodified.
+
 ## 0.1.0 (2026-11-02)
 - Initial draft. ProofGauntlet defined as a two-stage, deterministic measure of how much a registered proof can carry.
 - Section 3: any record listed in a PP-SPEC-004 registry, starting with proofregister.com, is a Subject Record; Full and Legacy Records; non-public records; overlay, never edit; every result says where the proof is found.
@@ -10,4 +13,3 @@
 - Rubric `PGR-0.1.0` (rubric/PGR-0.1.0.json).
 - Sections 8 to 12: Gauntlet Verdict; rankings with mandatory inclusion, selection disclosure, and no placement for sale; Gauntlet Verdict Record and Ranking Snapshot with tag `PSP-1:record`; human and machine forms; IP-G1 to IP-G5.
 - schemas/gauntlet.schema.json, openapi/proofgauntlet.openapi.yaml, vectors/gauntlet-vectors-0.1.0.json.
-- Licensed under the Proof Protocol License 1.1: specification text CC BY 4.0 from this first release; patents only under LICENSE.md Part A2 and PATENT-SCHEDULE.md; no trademark rights.

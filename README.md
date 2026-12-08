@@ -6,7 +6,7 @@
 >
 > Any use, implementation, derivative, citation, or incorporation of this work, in whole or in part, MUST attribute **Craig Thomas Ellrod and Proof Protocol**. See [NOTICE.md](NOTICE.md).
 >
-> Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 under Part A, which grants no patent or trademark rights. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+> Licensed under CC BY 4.0 (see LICENSE.md), which grants no patent or trademark rights. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 >
 > **Patents.** Patent terms are in [PATENT-SCHEDULE.md](PATENT-SCHEDULE.md). Claims not listed there are reserved by Craig Thomas Ellrod. Licensing: 1proofprotocol@gmail.com.
 >
@@ -98,9 +98,7 @@ curl https://proofgauntlet.com/api/v1/rating/proofregister.com/PR-2026-00001
 | [CITATION.cff](CITATION.cff) | Citation metadata |
 | [SECURITY.md](SECURITY.md) | Reporting protocol flaws |
 | [PATENT-SCHEDULE.md](PATENT-SCHEDULE.md) | Patent terms |
-| [LICENSE.md](LICENSE.md) | License terms |
-| [LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md) | CC BY 4.0, specification text |
-| [LICENSE-APACHE-2.0.md](LICENSE-APACHE-2.0.md) | Apache 2.0, for reference (A6); no version of this specification was released under it |
+| [LICENSE.md](LICENSE.md) | CC BY 4.0 |
 
 ## Status
 

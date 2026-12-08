@@ -11,7 +11,7 @@ info:
     Authored by Craig Thomas Ellrod, Proof Protocol. Specification text CC BY 4.0; no patent or trademark rights granted.
     ProofGauntlet is a trademark of Craig Thomas Ellrod.
   license:
-    name: CC BY 4.0 (specification text, Proof Protocol License 1.1 Part A)
+    name: CC BY 4.0
     url: https://creativecommons.org/licenses/by/4.0/
 servers:
   - url: https://proofgauntlet.com/api/v1

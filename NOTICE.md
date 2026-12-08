@@ -16,7 +16,7 @@ This applies to standards bodies, working groups, consortia, open source project
 
 ## License
 
-Proof Protocol License 1.1; specification text CC BY 4.0 under Part A, from the first release (0.1.0). This includes the rubric files, schemas, OpenAPI description, and conformance vectors. No version of this specification was released under the Apache License, Version 2.0. See LICENSE.md. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+CC BY 4.0. This includes the rubric files, schemas, OpenAPI description, and conformance vectors. See LICENSE.md. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## Patents
 
